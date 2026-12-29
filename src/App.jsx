@@ -1,5 +1,4 @@
 import { useEffect } from "react";
-import photo from "./assets/ricardo.webp";
 import Footer from "./components/Footer.jsx";
 import Header from "./components/Header.jsx";
 import HeroCanvas from "./components/HeroCanvas.jsx";
@@ -19,7 +18,7 @@ export default function App() {
       <main id="main">
         <section id="home" className="hero">
           <HeroCanvas />
-          <div className="wrap hero-grid">
+          <div className="wrap hero-content">
             <div className="hero-text">
               <h1>Ricardo Esteban Chávez Cáliz</h1>
               <p className="lead">Data engineer and mathematician</p>
@@ -33,7 +32,6 @@ export default function App() {
                 <a href="Ricardo-Chavez-Resume.pdf" download>Download my resume (PDF)</a>
               </p>
             </div>
-            <img className="portrait" src={photo} width="354" height="354" alt="Ricardo Esteban Chávez Cáliz" />
           </div>
         </section>
 
