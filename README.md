@@ -1,4 +1,4 @@
-# Hi, I'm Ricardo Chávez
+# Hi, I'm Ricardo Esteban Chávez Cáliz
 
 I'm a data engineer and mathematician from Mexico. I build cloud data platforms and pipelines with Python, SQL, Spark, Databricks and Azure, and I came to engineering from algebraic topology and graph theory.
 

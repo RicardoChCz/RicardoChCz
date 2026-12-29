@@ -14,8 +14,8 @@ export const links = [
 
 export const figures = [
   { value: "8 years", label: "in software and data engineering" },
-  { value: "5M+", label: "users in the consumer database I worked on for Coca-Cola" },
-  { value: "30+", label: "Coca-Cola websites running the SDK I helped build and support" },
+  { value: "5 years", label: "building scalable data platforms in the cloud" },
+  { value: "Since 2023", label: "on the data pipelines behind PepsiCo's financial analytics, at Tiger Analytics" },
 ];
 
 export const jobs = [

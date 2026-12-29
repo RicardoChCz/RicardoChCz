@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import photo from "./assets/ricardo.webp";
 import HeroCanvas from "./components/HeroCanvas.jsx";
-import ComplexExplorer from "./components/ComplexExplorer.jsx";
+import RandomGraph from "./components/RandomGraph.jsx";
 import { education, email, figures, jobs, links, outreach, projects, research, skills } from "./content.js";
 
 const sections = ["Experience", "Research", "Skills", "Projects", "Contact"];
@@ -29,7 +29,7 @@ export default function App() {
           <HeroCanvas />
           <div className="wrap hero-grid">
             <div className="hero-text">
-              <h1>Ricardo Chávez Cáliz</h1>
+              <h1>Ricardo Esteban Chávez Cáliz</h1>
               <p className="lead">Data engineer and mathematician</p>
               <p>
                 I build cloud data platforms and pipelines with Python, SQL, Spark, Databricks and Azure. I came to
@@ -40,7 +40,7 @@ export default function App() {
                 <a href="#experience">See my experience</a>
               </p>
             </div>
-            <img className="portrait" src={photo} width="354" height="354" alt="Ricardo Chávez Cáliz" />
+            <img className="portrait" src={photo} width="354" height="354" alt="Ricardo Esteban Chávez Cáliz" />
           </div>
         </section>
 
@@ -95,20 +95,42 @@ export default function App() {
                 My work in mathematics was in algebraic topology, which studies shapes through their pieces and holes.
                 Stochastic topology asks what those shapes look like when they are random.
               </p>
-              <ul className="works">
-                {research.map((r) => (
-                  <li key={r.title}>
-                    <h3>{r.title}</h3>
-                    <p>{r.detail}</p>
-                  </li>
-                ))}
-              </ul>
               <p>{outreach}</p>
               <p>
                 I have also written about mathematics in Spanish on <a href="https://blog.ricardochcz.com/">my blog</a>.
               </p>
             </div>
-            <ComplexExplorer />
+            <ul className="works">
+              {research.map((r) => (
+                <li key={r.title}>
+                  <h3>{r.title}</h3>
+                  <p>{r.detail}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section id="random-graphs" className="band deep">
+          <div className="wrap split play">
+            <div>
+              <h2>Hey, want to see something cool?</h2>
+              <p>
+                Since we're talking about random shapes, here's one you can play with. Take 60 points. For every pair,
+                flip a loaded coin that lands heads with probability <i>p</i>. Heads, you join them. Tails, you don't.
+                That's it: you've made an Erdős–Rényi random graph.
+              </p>
+              <p>
+                Now move <i>p</i> slowly and keep an eye on the largest piece, in orange. At first there are only
+                crumbs. Just past <i>p</i> = 1/60, one piece starts swallowing the others. Around{" "}
+                <i>p</i> = ln(60)/60, about 0.07, the last loose points tend to join in.
+              </p>
+              <p>
+                Nobody planned that. Every coin is independent, and still the whole graph changes its shape almost at
+                once. Stochastic topology looks for sudden changes like this one in more complicated random shapes.
+              </p>
+            </div>
+            <RandomGraph />
           </div>
         </section>
 
@@ -126,7 +148,7 @@ export default function App() {
           </div>
         </section>
 
-        <section id="projects" className="band deep">
+        <section id="projects" className="band blue">
           <div className="wrap">
             <h2>Earlier frontend projects</h2>
             <p>Web and mobile work from 2016 to 2019, before I moved to data engineering.</p>
