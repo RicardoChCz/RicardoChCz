@@ -1,29 +1,24 @@
 {
   "name": "ricardochcz",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
-  "dependencies": {
-    "jquery": "^3.3.1",
-    "node-sass": "^4.11.0",
-    "react": "^16.8.1",
-    "react-dom": "^16.8.1",
-    "react-id-swiper": "^1.6.8",
-    "react-router-dom": "^4.3.1",
-    "react-scripts": "2.1.4"
+  "type": "module",
+  "engines": {
+    "node": ">=22"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
   },
-  "eslintConfig": {
-    "extends": "react-app"
+  "dependencies": {
+    "@fontsource-variable/roboto": "^6.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
-  "browserslist": [
-    ">0.2%",
-    "not dead",
-    "not ie <= 11",
-    "not op_mini all"
-  ]
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "vite": "^8.4.6"
+  }
 }
