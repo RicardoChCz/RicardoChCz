@@ -30,6 +30,7 @@ export default function App() {
               <p className="actions">
                 <a className="button" href="#contact">Contact me</a>
                 <a href="#experience">See my experience</a>
+                <a href="Ricardo-Chavez-Resume.pdf" download>Download my resume (PDF)</a>
               </p>
             </div>
             <img className="portrait" src={photo} width="354" height="354" alt="Ricardo Esteban Chávez Cáliz" />

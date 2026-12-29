@@ -2,8 +2,17 @@
 
 I'm a data engineer and mathematician from Mexico. I build cloud data platforms and pipelines with Python, SQL, Spark, Databricks and Azure, and I came to engineering from algebraic topology and graph theory.
 
-- [ricardochcz.com](https://ricardochcz.com/)
+- [My website](https://ricardochcz.com/), with my experience, research and a random graph you can play with
 - [LinkedIn](https://www.linkedin.com/in/ricardochcz/)
-- [Mathemes, my mathematics blog (in Spanish)](https://blog.ricardochcz.com/)
+- [Mathemes](https://blog.ricardochcz.com/), my mathematics blog, in Spanish
 
-This repository holds the source of my website. See [docs/development.md](docs/development.md) to run it.
+## About this repository
+
+This is the source of my website, built with React and Vite. With Node 22 or later:
+
+```sh
+npm install
+npm run dev
+```
+
+[docs/development.md](docs/development.md) explains how to edit the content, how branches work and how to publish.
