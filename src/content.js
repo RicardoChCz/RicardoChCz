@@ -1,8 +1,5 @@
 // All the text of the site lives here. Edit this file to update it.
-import monas from "./assets/monas.webp";
-import pinon from "./assets/pinon.webp";
-import weenjoy from "./assets/weenjoy.webp";
-import win from "./assets/win.webp";
+// The projects page has its own file, projects-content.js.
 
 export const email = "ricardo.ch.cz@gmail.com";
 
@@ -112,31 +109,6 @@ export const research = [
 
 export const outreach =
   "From 2015 to 2018 I also co-organized Degustaciones Matemáticas and the seminar Prospectos en Topología, and coordinated activities at the Morelia Mathematics Fair.";
-
-export const projects = [
-  {
-    title: "Weenjoy site",
-    image: weenjoy,
-    detail: "Promotional site in Vue and Nuxt, with server-side rendering and SEO. Team project.",
-  },
-  {
-    title: "WIN platform",
-    image: win,
-    detail: "Web app for Weenjoy's partners in React and Node.js, connected to its API. Team project.",
-  },
-  {
-    title: "Piñon 360",
-    image: pinon,
-    detail: "Responsive interface for managing health care information in US hospitals. HTML, CSS and JavaScript.",
-    href: "https://demo.ricardochcz.com/pinon360",
-  },
-  {
-    title: "Monas Fun & Food",
-    image: monas,
-    tall: true,
-    detail: "React Native app for iOS and Android to contact the restaurant's branches and book by email.",
-  },
-];
 
 export const skills = [
   { area: "Data", items: ["Python", "SQL", "Spark", "Databricks", "ETL and ELT", "Data modeling", "Power BI"] },

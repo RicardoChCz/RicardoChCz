@@ -10,7 +10,9 @@ npm run build    # writes the site to dist/
 npm run preview  # serves dist/ locally
 ```
 
-All the text is in `src/content.js`, except the introductions, which are in `src/App.jsx`.
+There are two pages: the home page (`index.html`) and the projects page (`projects/index.html`).
+
+The text of the home page is in `src/content.js`, except the introductions, which are in `src/App.jsx`. To add a project, edit `src/projects-content.js` and put its screenshot in `src/assets/`.
 
 ## Branches
 

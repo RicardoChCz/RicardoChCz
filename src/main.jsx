@@ -7,10 +7,11 @@ import "./styles.css";
 const oldRoutes = {
   "#/about": "#experience",
   "#/skills": "#skills",
-  "#/portafolio": "#projects",
   "#/contact": "#contact",
 };
-const target = oldRoutes[window.location.hash.replace(/\/$/, "")];
+const oldHash = window.location.hash.replace(/\/$/, "");
+if (oldHash === "#/portafolio") window.location.replace("projects/");
+const target = oldRoutes[oldHash];
 if (target) window.history.replaceState(null, "", target);
 
 createRoot(document.getElementById("root")).render(<App />);

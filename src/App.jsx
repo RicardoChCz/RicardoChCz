@@ -1,10 +1,10 @@
 import { useEffect } from "react";
 import photo from "./assets/ricardo.webp";
+import Footer from "./components/Footer.jsx";
+import Header from "./components/Header.jsx";
 import HeroCanvas from "./components/HeroCanvas.jsx";
 import RandomGraph from "./components/RandomGraph.jsx";
-import { education, email, figures, jobs, links, outreach, projects, research, skills } from "./content.js";
-
-const sections = ["Experience", "Research", "Skills", "Projects", "Contact"];
+import { education, figures, jobs, outreach, research, skills } from "./content.js";
 
 export default function App() {
   // The sections do not exist yet when the browser first looks for the #anchor.
@@ -14,15 +14,7 @@ export default function App() {
 
   return (
     <>
-      <a className="skip" href="#main">Skip to content</a>
-      <header className="top">
-        <a className="brand" href="#home">RicardoChCz</a>
-        <nav aria-label="Sections">
-          {sections.map((s) => (
-            <a key={s} href={`#${s.toLowerCase()}`}>{s}</a>
-          ))}
-        </nav>
-      </header>
+      <Header />
 
       <main id="main">
         <section id="home" className="hero">
@@ -149,36 +141,17 @@ export default function App() {
         </section>
 
         <section id="projects" className="band blue">
-          <div className="wrap">
-            <h2>Earlier frontend projects</h2>
-            <p>Web and mobile work from 2016 to 2019, before I moved to data engineering.</p>
-            <ul className="projects">
-              {projects.map((p) => (
-                <li key={p.title}>
-                  <div className="shot">
-                    <img className={p.tall ? "tall" : ""} src={p.image} alt={`Screenshot of ${p.title}`} loading="lazy" />
-                  </div>
-                  <h3>{p.title}</h3>
-                  <p>{p.detail}</p>
-                  {p.href && <p><a href={p.href}>Open the {p.title} demo</a></p>}
-                </li>
-              ))}
-            </ul>
+          <div className="wrap teaser">
+            <div>
+              <h2>Projects</h2>
+              <p>Web and mobile apps I've built, with newer work on the way.</p>
+            </div>
+            <a className="button" href="projects/">See my projects</a>
           </div>
         </section>
       </main>
 
-      <footer id="contact" className="band contact">
-        <div className="wrap">
-          <h2>Contact</h2>
-          <a className="email" href={`mailto:${email}`}>{email}</a>
-          <ul>
-            {links.map((l) => (
-              <li key={l.href}><a href={l.href}>{l.label}</a></li>
-            ))}
-          </ul>
-        </div>
-      </footer>
+      <Footer />
     </>
   );
 }
